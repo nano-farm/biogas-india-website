@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Educational video coming soon">
+  <rect width="640" height="360" fill="#14352c"/>
+  <rect x="0" y="292" width="640" height="68" fill="#0f2a23"/>
+  <g transform="translate(392 70) scale(0.32)" opacity="0.92">
+    <path d="M118 168h62c8 0 14 6 14 14v86c0 10-8 18-18 18h-46c-10 0-18-8-18-18v-86c0-8 6-14 14-14z" fill="#e7ebe8"/>
+    <rect x="108" y="108" width="78" height="16" rx="3" fill="#3d8b62"/>
+    <rect x="146" y="292" width="36" height="214" rx="10" fill="#e7ebe8"/>
+    <path d="M168 248c0-18 28-32 164-32s164 14 164 32v292c0 42-52 72-164 72s-164-30-164-72z" fill="#f4f6f4"/>
+    <path d="M196 236 L332 108 L468 236 Z" fill="#2f7a4a"/>
+    <rect x="320" y="42" width="24" height="78" rx="4" fill="#3d8b62"/>
+    <rect x="488" y="268" width="78" height="28" rx="8" fill="#e7ebe8"/>
+  </g>
+  <text x="40" y="168" fill="#ffffff" font-family="Segoe UI, system-ui, sans-serif" font-size="36" font-weight="700">Coming soon</text>
+  <text x="40" y="206" fill="#d7ebe2" font-family="Segoe UI, system-ui, sans-serif" font-size="20">Educational video not yet published</text>
+  <text x="36" y="332" fill="#d7ebe2" font-family="Segoe UI, system-ui, sans-serif" font-size="20">Biogas India learning video</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 700" role="img" aria-labelledby="compTitle compDesc">
+  <title id="compTitle">Main parts of a portable biogas plant</title>
+  <desc id="compDesc">Labelled illustration showing the digester tank, feed inlet, slurry outlet, gas collection section, gas outlet pipe, and associated connections.</desc>
+  <defs>
+    <linearGradient id="cbody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9ddd9"/>
+      <stop offset="0.2" stop-color="#f8f9f7"/>
+      <stop offset="0.6" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#cfd4d0"/>
+    </linearGradient>
+    <linearGradient id="ccone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f7a4a"/>
+      <stop offset="1" stop-color="#145232"/>
+    </linearGradient>
+  </defs>
+  <rect width="980" height="700" fill="#f6f8f6"/>
+
+  <!-- plant drawn in absolute coordinates so labels can meet each part -->
+  <ellipse cx="500" cy="662" rx="176" ry="16" fill="#143028" opacity="0.08"/>
+  <path d="M292 196h60c7 0 12 5 12 12v74c0 9-7 16-16 16h-44c-9 0-16-7-16-16v-74c0-7 5-12 12-12z" fill="#eef1ee" stroke="#c5cbc6"/>
+  <path d="M298 196h48l-7-24h-34z" fill="#f7f8f6" stroke="#c5cbc6"/>
+  <rect x="284" y="142" width="74" height="14" rx="3" fill="#1f6a42"/>
+  <rect x="318" y="302" width="32" height="188" rx="9" fill="#eef1ee" stroke="#c5cbc6"/>
+  <path d="M350 468c24 10 36 26 36 46" fill="none" stroke="#dfe3e0" stroke-width="24" stroke-linecap="round"/>
+  <path d="M350 268c0-16 26-28 150-28s150 12 150 28v278c0 38-48 66-150 66s-150-28-150-66z" fill="url(#cbody)" stroke="#c5cbc6" stroke-width="2"/>
+  <ellipse cx="500" cy="268" rx="150" ry="26" fill="#f3f5f3" stroke="#c5cbc6" stroke-width="2"/>
+  <path d="M378 256 L500 138 L622 256 Z" fill="url(#ccone)"/>
+  <ellipse cx="500" cy="256" rx="122" ry="14" fill="#174f30"/>
+  <g fill="none" stroke="#d5dad6" stroke-width="6">
+    <path d="M358 328c16 12 70 20 142 20s126-8 142-20"/>
+    <path d="M356 380c18 14 74 22 144 22s126-8 144-22"/>
+    <path d="M356 432c18 14 74 22 144 22s126-8 144-22"/>
+    <path d="M358 484c16 12 72 20 142 20s126-8 142-20"/>
+  </g>
+  <rect x="400" y="278" width="62" height="30" rx="4" fill="none" stroke="#d5dad6" stroke-width="3"/>
+  <rect x="538" y="278" width="62" height="30" rx="4" fill="none" stroke="#d5dad6" stroke-width="3"/>
+  <rect x="488" y="72" width="24" height="74" rx="4" fill="#1f6a42"/>
+  <rect x="482" y="66" width="36" height="12" rx="3" fill="#184f32"/>
+  <rect x="644" y="282" width="70" height="26" rx="8" fill="#eef1ee" stroke="#c5cbc6"/>
+  <ellipse cx="714" cy="295" rx="7" ry="13" fill="#e7ebe7" stroke="#c5cbc6"/>
+
+  <g font-family="Segoe UI, system-ui, sans-serif" fill="#1c332b">
+    <text x="28" y="78" font-size="16" font-weight="700">Gas outlet pipe</text>
+    <text x="28" y="98" font-size="13" fill="#5c6b66">Carries collected biogas away</text>
+    <line x1="188" y1="84" x2="476" y2="84" stroke="#1f6a42" stroke-width="1.6"/>
+    <circle cx="488" cy="84" r="4" fill="#1f6a42"/>
+
+    <text x="28" y="188" font-size="16" font-weight="700">Gas collection section</text>
+    <text x="28" y="208" font-size="13" fill="#5c6b66">Green conical top of the plant</text>
+    <line x1="214" y1="196" x2="456" y2="214" stroke="#1f6a42" stroke-width="1.6"/>
+    <circle cx="468" cy="216" r="4" fill="#1f6a42"/>
+
+    <text x="28" y="292" font-size="16" font-weight="700">Feed inlet</text>
+    <text x="28" y="312" font-size="13" fill="#5c6b66">Opening for organic material</text>
+    <line x1="176" y1="280" x2="292" y2="176" stroke="#1f6a42" stroke-width="1.6"/>
+    <circle cx="300" cy="168" r="4" fill="#1f6a42"/>
+
+    <text x="760" y="250" font-size="16" font-weight="700">Slurry outlet</text>
+    <text x="760" y="270" font-size="13" fill="#5c6b66">Discharge for digested slurry</text>
+    <line x1="752" y1="258" x2="722" y2="295" stroke="#1f6a42" stroke-width="1.6"/>
+    <circle cx="714" cy="295" r="4" fill="#1f6a42"/>
+
+    <text x="760" y="420" font-size="16" font-weight="700">Digester tank</text>
+    <text x="760" y="440" font-size="13" fill="#5c6b66">White ribbed vessel body</text>
+    <line x1="752" y1="428" x2="658" y2="428" stroke="#1f6a42" stroke-width="1.6"/>
+    <circle cx="650" cy="428" r="4" fill="#1f6a42"/>
+
+    <text x="760" y="530" font-size="16" font-weight="700">Associated connections</text>
+    <text x="760" y="550" font-size="13" fill="#5c6b66">Inlet, outlet, and pipe joints</text>
+    <line x1="752" y1="522" x2="656" y2="308" stroke="#1f6a42" stroke-width="1.6"/>
+    <circle cx="650" cy="300" r="4" fill="#1f6a42"/>
+  </g>
+</svg>
