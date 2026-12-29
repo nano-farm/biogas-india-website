@@ -1,7 +1,7 @@
 @media (max-width: 1040px) {
   .nav-list a {
-    font-size: 0.86rem;
-    padding: 8px 7px;
+    font-size: 0.72rem;
+    padding: 8px 6px;
   }
 }
 
@@ -24,6 +24,19 @@
     grid-template-columns: 1fr 1fr;
   }
 
+  .steps li {
+    border-right: 1px dashed var(--line-strong);
+    border-bottom: 1px dashed var(--line-strong);
+  }
+
+  .steps li:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .steps li:nth-child(n + 5) {
+    border-bottom: 0;
+  }
+
   h1 {
     max-width: none;
   }
@@ -40,8 +53,8 @@
     top: 100%;
     margin: 0;
     padding: 8px 16px 16px;
-    background: #fffdf8;
-    border-bottom: 1px solid var(--line);
+    background: #1e1e1e;
+    border-bottom: 3px solid #1abc9c;
     flex-direction: column;
     align-items: stretch;
   }
@@ -49,7 +62,6 @@
   .nav.is-open {
     display: flex;
     min-height: calc(100dvh - var(--header));
-    box-shadow: 0 16px 28px rgba(22, 40, 34, 0.12);
   }
 
   .nav-list {
@@ -58,9 +70,10 @@
   }
 
   .nav-list a {
-    font-size: 1rem;
-    padding: 12px 12px;
-    border-radius: 10px;
+    font-size: 0.92rem;
+    padding: 12px 4px;
+    border-radius: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   }
 
   .nav .btn {
@@ -106,6 +119,17 @@
     grid-template-columns: 1fr;
   }
 
+  .steps li,
+  .steps li:nth-child(2n),
+  .steps li:nth-child(3n) {
+    border-right: 0;
+    border-bottom: 1px dashed var(--line-strong);
+  }
+
+  .steps li:last-child {
+    border-bottom: 0;
+  }
+
   .hero-actions,
   .section-actions {
     flex-direction: column;
@@ -126,7 +150,7 @@
 
   .size-list .part-button {
     padding-inline: 8px;
-    font-size: 0.9rem;
+    font-size: 0.78rem;
   }
 
   .viewer-panel,

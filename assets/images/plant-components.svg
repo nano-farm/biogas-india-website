@@ -13,7 +13,7 @@
       <stop offset="1" stop-color="#145232"/>
     </linearGradient>
   </defs>
-  <rect width="980" height="700" fill="#f6f3ec"/>
+  <rect width="980" height="700" fill="#f4f7f8"/>
 
   <!-- plant drawn in absolute coordinates so labels can meet each part -->
   <ellipse cx="500" cy="662" rx="176" ry="16" fill="#143028" opacity="0.08"/>
@@ -39,35 +39,35 @@
   <rect x="644" y="282" width="70" height="26" rx="8" fill="#eef1ee" stroke="#c5cbc6"/>
   <ellipse cx="714" cy="295" rx="7" ry="13" fill="#e7ebe7" stroke="#c5cbc6"/>
 
-  <g font-family="Segoe UI, system-ui, sans-serif" fill="#1c332b">
+  <g font-family="Inter, Segoe UI, sans-serif" fill="#1e1e1e">
     <text x="28" y="78" font-size="16" font-weight="700">Gas outlet pipe</text>
-    <text x="28" y="98" font-size="13" fill="#5c6b66">Carries collected biogas away</text>
-    <line x1="188" y1="84" x2="476" y2="84" stroke="#1f6a42" stroke-width="1.6"/>
-    <circle cx="488" cy="84" r="4" fill="#1f6a42"/>
+    <text x="28" y="98" font-size="13" fill="#3d4c59">Carries collected biogas away</text>
+    <line x1="188" y1="84" x2="476" y2="84" stroke="#2a4e6e" stroke-width="1.6"/>
+    <circle cx="488" cy="84" r="4" fill="#2a4e6e"/>
 
     <text x="28" y="188" font-size="16" font-weight="700">Gas collection section</text>
-    <text x="28" y="208" font-size="13" fill="#5c6b66">Green conical top of the plant</text>
-    <line x1="214" y1="196" x2="456" y2="214" stroke="#1f6a42" stroke-width="1.6"/>
-    <circle cx="468" cy="216" r="4" fill="#1f6a42"/>
+    <text x="28" y="208" font-size="13" fill="#3d4c59">Green conical top of the plant</text>
+    <line x1="214" y1="196" x2="456" y2="214" stroke="#2a4e6e" stroke-width="1.6"/>
+    <circle cx="468" cy="216" r="4" fill="#2a4e6e"/>
 
     <text x="28" y="292" font-size="16" font-weight="700">Feed inlet</text>
-    <text x="28" y="312" font-size="13" fill="#5c6b66">Opening for organic material</text>
-    <line x1="176" y1="280" x2="292" y2="176" stroke="#1f6a42" stroke-width="1.6"/>
-    <circle cx="300" cy="168" r="4" fill="#1f6a42"/>
+    <text x="28" y="312" font-size="13" fill="#3d4c59">Opening for organic material</text>
+    <line x1="176" y1="280" x2="292" y2="176" stroke="#2a4e6e" stroke-width="1.6"/>
+    <circle cx="300" cy="168" r="4" fill="#2a4e6e"/>
 
     <text x="760" y="250" font-size="16" font-weight="700">Slurry outlet</text>
-    <text x="760" y="270" font-size="13" fill="#5c6b66">Discharge for digested slurry</text>
-    <line x1="752" y1="258" x2="722" y2="295" stroke="#1f6a42" stroke-width="1.6"/>
-    <circle cx="714" cy="295" r="4" fill="#1f6a42"/>
+    <text x="760" y="270" font-size="13" fill="#3d4c59">Discharge for digested slurry</text>
+    <line x1="752" y1="258" x2="722" y2="295" stroke="#2a4e6e" stroke-width="1.6"/>
+    <circle cx="714" cy="295" r="4" fill="#2a4e6e"/>
 
     <text x="760" y="420" font-size="16" font-weight="700">Digester tank</text>
-    <text x="760" y="440" font-size="13" fill="#5c6b66">White ribbed vessel body</text>
-    <line x1="752" y1="428" x2="658" y2="428" stroke="#1f6a42" stroke-width="1.6"/>
-    <circle cx="650" cy="428" r="4" fill="#1f6a42"/>
+    <text x="760" y="440" font-size="13" fill="#3d4c59">White ribbed vessel body</text>
+    <line x1="752" y1="428" x2="658" y2="428" stroke="#2a4e6e" stroke-width="1.6"/>
+    <circle cx="650" cy="428" r="4" fill="#2a4e6e"/>
 
     <text x="760" y="530" font-size="16" font-weight="700">Associated connections</text>
-    <text x="760" y="550" font-size="13" fill="#5c6b66">Inlet, outlet, and pipe joints</text>
-    <line x1="752" y1="522" x2="656" y2="308" stroke="#1f6a42" stroke-width="1.6"/>
-    <circle cx="650" cy="300" r="4" fill="#1f6a42"/>
+    <text x="760" y="550" font-size="13" fill="#3d4c59">Inlet, outlet, and pipe joints</text>
+    <line x1="752" y1="522" x2="656" y2="308" stroke="#2a4e6e" stroke-width="1.6"/>
+    <circle cx="650" cy="300" r="4" fill="#2a4e6e"/>
   </g>
 </svg>
