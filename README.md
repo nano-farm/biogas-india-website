@@ -9,8 +9,7 @@ The site is associated with [BioPower](https://biopower.co.in/).
 - A single-page homepage with the planned sections, navigation, and footer
 - Responsive layout for desktop, tablet, and mobile
 - Original illustrations of the portable plant form (white ribbed tank, green conical top, central pipe, inlet, and outlet)
-- Placeholders for the 1 m³, 2 m³, and 3 m³ interactive models
-- A reserved 3D viewer area without inactive controls
+- Interactive 3D models of the 1 m³, 2 m³, and 3 m³ plants, opened from the capacity cards or the Explore 3D section
 - A video library with placeholders and reserved YouTube embed slots
 - SEO files: title, description, canonical placeholder, Open Graph tags, `sitemap.xml`, and `robots.txt`
 
@@ -26,7 +25,7 @@ python3 -m http.server 8080
 
 Then open `http://127.0.0.1:8080/`.
 
-A local server is required for the model-file checks. Opening `index.html` directly from disk can block those checks.
+A local server is required for the 3D models. Browsers block them when `index.html` is opened directly from disk.
 
 ## Canonical URL
 
@@ -62,27 +61,15 @@ No environment variables are required for this version.
 
 This repository does not create Cloudflare resources, change DNS, or attach a domain.
 
-## Adding the 3D models
+## 3D models
 
-The reserved files are:
+- `js/model-viewer.js` connects the buttons, part list, and descriptions. It is small and loads with the page.
+- `js/plant-viewer.js` draws the model. It loads with the Three.js bundle in `js/vendor/three/` only when a visitor opens a model.
+- `assets/models/` holds the GLB files and `manifest.json`, which records which ones are published.
 
-- `assets/models/plant-1m3.glb`
-- `assets/models/plant-2m3.glb`
-- `assets/models/plant-3m3.glb`
+Visitors can rotate, zoom, reset the view, and highlight the six named parts. To replace a model, keep the file name and the part names listed in `assets/models/README.md`. Part descriptions are in the `PARTS` object in `js/model-viewer.js`.
 
-`assets/models/manifest.json` records whether each file is published. All three flags start as `false`, so the page does not request missing GLB files. If a flag is false, or the file is missing, the card and viewer keep the placeholder: “Interactive 3D model is being prepared.”
-
-When a real GLB is added:
-
-1. Copy the file to the matching path above.
-2. Set the matching flag in `assets/models/manifest.json` to `true`.
-3. Keep the `data-model` and `data-capacity` attributes on the capacity card and on `#model-viewer-root`.
-4. Replace the temporary “model file found” branch in `mountFutureViewer()` with the chosen viewer, for example Three.js or `<model-viewer>`.
-5. Load `plant-1m3.glb`, `plant-2m3.glb`, or `plant-3m3.glb` according to the selected capacity.
-
-The planned viewer features are rotation, zoom, component highlighting, component selection, exploded view, and component descriptions. Add those controls only when they operate on a real model.
-
-Do not commit empty or fake GLB files.
+The models are visual reconstructions. Do not present their dimensions as product specifications.
 
 ## Adding educational videos
 
@@ -106,7 +93,9 @@ css/responsive.css
 js/main.js
 js/navigation.js
 js/model-viewer.js
+js/plant-viewer.js
 js/video-library.js
+js/vendor/three/
 assets/images/
 assets/icons/
 assets/videos/

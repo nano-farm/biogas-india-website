@@ -96,6 +96,15 @@
     min-height: 320px;
   }
 
+  .viewer-panel,
+  .dialog-body {
+    padding: 18px;
+  }
+
+  .model-dialog .viewer-stage {
+    height: 42vh;
+  }
+
   .component-figure {
     overflow-x: auto;
   }

@@ -118,36 +118,36 @@
           </div>
           <div class="card-grid">
             <article class="card">
-              <div class="card-media" data-model-slot data-capacity="1m3" data-model="assets/models/plant-1m3.glb">
+              <div class="card-media">
                 <img src="assets/images/plant.svg" alt="Preview illustration of the 1 m³ portable biogas plant" width="320" height="360" loading="lazy">
               </div>
               <div class="card-body">
                 <p class="capacity">1 m³</p>
                 <h3>Portable Biogas Plant – 1 m³</h3>
                 <p>Explore the compact-capacity portable biogas plant.</p>
-                <button class="btn btn-secondary" type="button" data-explore-model="1m3">Explore Model</button>
+                <button class="btn btn-secondary" type="button" data-explore-model="1m3" aria-label="Explore the 1 m³ model in 3D">Explore Model</button>
               </div>
             </article>
             <article class="card">
-              <div class="card-media" data-model-slot data-capacity="2m3" data-model="assets/models/plant-2m3.glb">
+              <div class="card-media">
                 <img src="assets/images/plant.svg" alt="Preview illustration of the 2 m³ portable biogas plant" width="320" height="360" loading="lazy">
               </div>
               <div class="card-body">
                 <p class="capacity">2 m³</p>
                 <h3>Portable Biogas Plant – 2 m³</h3>
                 <p>Explore the medium-capacity portable biogas plant.</p>
-                <button class="btn btn-secondary" type="button" data-explore-model="2m3">Explore Model</button>
+                <button class="btn btn-secondary" type="button" data-explore-model="2m3" aria-label="Explore the 2 m³ model in 3D">Explore Model</button>
               </div>
             </article>
             <article class="card">
-              <div class="card-media" data-model-slot data-capacity="3m3" data-model="assets/models/plant-3m3.glb">
+              <div class="card-media">
                 <img src="assets/images/plant.svg" alt="Preview illustration of the 3 m³ portable biogas plant" width="320" height="360" loading="lazy">
               </div>
               <div class="card-body">
                 <p class="capacity">3 m³</p>
                 <h3>Portable Biogas Plant – 3 m³</h3>
                 <p>Explore the larger-capacity portable biogas plant.</p>
-                <button class="btn btn-secondary" type="button" data-explore-model="3m3">Explore Model</button>
+                <button class="btn btn-secondary" type="button" data-explore-model="3m3" aria-label="Explore the 3 m³ model in 3D">Explore Model</button>
               </div>
             </article>
           </div>
@@ -159,24 +159,22 @@
           <div class="section-head">
             <p class="eyebrow">Interactive learning</p>
             <h2 id="experience-heading">Explore Every Component in 3D</h2>
-            <p class="section-copy">This area is reserved for interactive 3D demonstrations of the portable biogas plant. The model files are still being prepared, so the viewer is shown as a designed placeholder rather than a set of controls that do not yet work.</p>
+            <p class="section-copy">Open a plant to turn it around, zoom in, and pick out each part. The 3D files are about 4 MB each and download only when you open one.</p>
           </div>
-          <div class="viewer">
-            <div class="viewer-stage" data-model-slot data-capacity="2m3" data-model="assets/models/plant-2m3.glb" id="model-viewer-root">
-              <img src="assets/images/plant.svg" alt="Product preview reserved for the future interactive 3D biogas plant viewer" width="420" height="472" loading="lazy">
+          <div class="viewer" data-model-experience>
+            <div class="viewer-stage" data-viewer-stage>
+              <img src="assets/images/plant.svg" alt="Illustration of a portable biogas plant, shown until a 3D model is opened" width="420" height="472" loading="lazy">
             </div>
             <div class="viewer-panel">
-              <h3>Viewer planned for the finished models</h3>
-              <p class="section-copy">When the GLB models and viewer are connected, this section is structured to support:</p>
-              <ul>
-                <li>360-degree rotation</li>
-                <li>Zoom in and zoom out</li>
-                <li>Component highlighting</li>
-                <li>Component selection</li>
-                <li>Exploded view</li>
-                <li>Component descriptions</li>
-              </ul>
-              <p class="note">The interactive 3D model is being prepared. Each capacity card already points to its reserved model path, so a later viewer can load the matching file without redesigning this layout.</p>
+              <h3>Choose a plant to open</h3>
+              <div class="size-list" role="group" aria-label="Plant capacity">
+                <button class="part-button" type="button" data-open-inline="1m3" aria-pressed="false">1 m³</button>
+                <button class="part-button" type="button" data-open-inline="2m3" aria-pressed="false">2 m³</button>
+                <button class="part-button" type="button" data-open-inline="3m3" aria-pressed="false">3 m³</button>
+              </div>
+              <p class="viewer-hint">Drag to rotate. Pinch to zoom, or click the model and scroll.</p>
+              <div data-viewer-parts hidden></div>
+              <p class="viewer-note">These are visual models of the plant exterior for learning, not engineering drawings. Each plant is framed to fill the view, so the three sizes look similar on screen.</p>
             </div>
           </div>
         </div>
@@ -279,7 +277,7 @@
             <article class="app-card">
               <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V6l8-3 8 3v13"/><path d="M9 19v-6h6v6"/></svg></div>
               <h3>Educational institutions</h3>
-              <p>Schools and colleges can use a visible plant, diagrams, and later 3D models to teach anaerobic digestion and renewable energy.</p>
+              <p>Schools and colleges can use a visible plant, diagrams, and 3D models to teach anaerobic digestion and renewable energy.</p>
             </article>
             <article class="app-card">
               <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V8l8-4 8 4v12"/><path d="M9 20v-6h6v6"/><path d="M4 12h16"/></svg></div>
@@ -405,7 +403,7 @@
               <li><a href="#plants">1 m³ portable plant</a></li>
               <li><a href="#plants">2 m³ portable plant</a></li>
               <li><a href="#plants">3 m³ portable plant</a></li>
-              <li><a href="#experience">3D model area</a></li>
+              <li><a href="#experience">3D plant models</a></li>
             </ul>
           </div>
           <div>
@@ -426,10 +424,16 @@
 
     <dialog class="model-dialog" data-model-dialog aria-labelledby="dialog-title">
       <div class="dialog-body">
-        <h2 id="dialog-title" data-dialog-title>Portable biogas plant</h2>
-        <div class="viewer-stage" data-dialog-stage></div>
-        <p data-dialog-copy></p>
-        <button class="btn btn-primary" type="button" data-dialog-close>Close</button>
+        <div class="dialog-head">
+          <h2 id="dialog-title" data-dialog-title>Portable biogas plant</h2>
+          <button class="btn btn-secondary" type="button" data-dialog-close>Close</button>
+        </div>
+        <div class="viewer-stage" data-viewer-stage>
+          <img src="assets/images/plant.svg" alt="" width="280" height="315" loading="lazy">
+        </div>
+        <p class="viewer-hint">Drag to rotate. Pinch or scroll to zoom.</p>
+        <div data-viewer-parts hidden></div>
+        <p class="viewer-note">This is a visual model of the plant exterior for learning, not an engineering drawing.</p>
       </div>
     </dialog>
 
