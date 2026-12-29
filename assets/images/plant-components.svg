@@ -13,7 +13,7 @@
       <stop offset="1" stop-color="#145232"/>
     </linearGradient>
   </defs>
-  <rect width="980" height="700" fill="#f6f8f6"/>
+  <rect width="980" height="700" fill="#f6f3ec"/>
 
   <!-- plant drawn in absolute coordinates so labels can meet each part -->
   <ellipse cx="500" cy="662" rx="176" ry="16" fill="#143028" opacity="0.08"/>

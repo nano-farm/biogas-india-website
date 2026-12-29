@@ -23,7 +23,19 @@
     if (event.key === "Escape") setOpen(false);
   });
 
-  const sectionIds = ["home", "plants", "how-it-works", "applications", "learning", "about"];
+  const sectionIds = ["home", "introduction", "plants", "experience", "how-it-works", "components", "applications", "learning", "faq", "about"];
+  const navForSection = {
+    home: "home",
+    introduction: "home",
+    plants: "plants",
+    experience: "plants",
+    "how-it-works": "how-it-works",
+    components: "how-it-works",
+    applications: "applications",
+    learning: "learning",
+    faq: "learning",
+    about: "about",
+  };
   const links = Array.from(nav.querySelectorAll('.nav-list a[href^="#"]'));
 
   function markCurrent() {
@@ -31,10 +43,13 @@
     let current = "home";
     sectionIds.forEach(function (id) {
       const section = document.getElementById(id);
-      if (section && section.offsetTop <= fromTop) current = id;
+      if (!section) return;
+      const top = section.getBoundingClientRect().top + window.scrollY;
+      if (top <= fromTop) current = id;
     });
+    const navId = navForSection[current] || "home";
     links.forEach(function (link) {
-      const match = link.getAttribute("href") === "#" + current;
+      const match = link.getAttribute("href") === "#" + navId;
       if (match) link.setAttribute("aria-current", "true");
       else link.removeAttribute("aria-current");
     });

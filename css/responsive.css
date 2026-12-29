@@ -1,8 +1,19 @@
+@media (max-width: 1040px) {
+  .nav-list a {
+    font-size: 0.86rem;
+    padding: 8px 7px;
+  }
+}
+
 @media (max-width: 980px) {
   .hero-grid,
-  .split,
   .viewer,
   .footer-grid,
+  .path-list,
+  .viewer-steps {
+    grid-template-columns: 1fr;
+  }
+
   .card-grid,
   .app-grid,
   .video-grid,
@@ -11,13 +22,6 @@
   .point-grid,
   .component-notes {
     grid-template-columns: 1fr 1fr;
-  }
-
-  .hero-grid,
-  .split,
-  .viewer,
-  .footer-grid {
-    grid-template-columns: 1fr;
   }
 
   h1 {
@@ -35,8 +39,8 @@
     right: 0;
     top: 100%;
     margin: 0;
-    padding: 12px 20px 20px;
-    background: white;
+    padding: 8px 16px 16px;
+    background: #fffdf8;
     border-bottom: 1px solid var(--line);
     flex-direction: column;
     align-items: stretch;
@@ -44,6 +48,8 @@
 
   .nav.is-open {
     display: flex;
+    min-height: calc(100dvh - var(--header));
+    box-shadow: 0 16px 28px rgba(22, 40, 34, 0.12);
   }
 
   .nav-list {
@@ -51,9 +57,15 @@
     align-items: stretch;
   }
 
-  .nav-list a,
+  .nav-list a {
+    font-size: 1rem;
+    padding: 12px 12px;
+    border-radius: 10px;
+  }
+
   .nav .btn {
     width: 100%;
+    margin-top: 8px;
   }
 
   .site-header {
@@ -71,9 +83,16 @@
     width: min(var(--max), calc(100% - 28px));
   }
 
-  .hero,
+  .hero {
+    padding: 36px 0 28px;
+  }
+
   .section {
-    padding: 56px 0;
+    padding: 52px 0;
+  }
+
+  .path {
+    padding: 22px 0 24px;
   }
 
   .card-grid,
@@ -87,18 +106,37 @@
     grid-template-columns: 1fr;
   }
 
+  .hero-actions,
+  .section-actions {
+    flex-direction: column;
+  }
+
   .hero-actions .btn,
   .section-actions .btn {
     width: 100%;
   }
 
+  .card-media {
+    min-height: 200px;
+  }
+
   .viewer-stage {
-    min-height: 320px;
+    min-height: 340px;
+  }
+
+  .size-list .part-button {
+    padding-inline: 8px;
+    font-size: 0.9rem;
   }
 
   .viewer-panel,
   .dialog-body {
     padding: 18px;
+  }
+
+  .model-dialog {
+    width: calc(100% - 16px);
+    max-height: calc(100% - 16px);
   }
 
   .model-dialog .viewer-stage {
